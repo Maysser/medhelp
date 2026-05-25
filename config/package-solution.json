@@ -1,0 +1,42 @@
+﻿{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "medhelp-spfx-client-side-solution",
+    "id": "264c421f-0dbb-4f7e-9268-fba25654a2f6",
+    "version": "1.0.3.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "medhelp-spfx description"
+      },
+      "longDescription": {
+        "default": "medhelp-spfx description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "medhelp-spfx Feature",
+        "description": "The feature that activates elements of the medhelp-spfx solution.",
+        "id": "4ebf52fd-df28-4791-b4cb-d56ba42088ed",
+        "version": "1.0.3.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/medhelp-spfx.sppkg"
+  }
+}
+
+

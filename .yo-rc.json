@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.8",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "medhelp-spfx",
+    "libraryId": "264c421f-0dbb-4f7e-9268-fba25654a2f6",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "medhelp-spfx",
+    "solutionShortDescription": "medhelp-spfx description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

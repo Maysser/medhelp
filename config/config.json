@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "med-help-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/medHelp/MedHelpWebPart.js",
+          "manifest": "./src/webparts/medHelp/MedHelpWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MedHelpWebPartStrings": "lib/webparts/medHelp/loc/{locale}.js"
+  }
+}

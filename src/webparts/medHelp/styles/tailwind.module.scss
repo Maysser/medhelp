@@ -1,0 +1,420 @@
+/* ===================================================== */
+
+/* TAILWIND SOURCE - Source CSS pour la compilation     */
+
+/* ===================================================== */
+
+/* Ce fichier est lu par la CLI Tailwind pour generer    */
+
+/* le fichier final tailwind.module.scss                 */
+
+/*                                                       */
+
+/* IMPORTANT : on n'utilise PAS @tailwind base;          */
+
+/* car preflight: false est deja dans tailwind.config.js */
+
+/* ===================================================== */
+
+/* @tailwind components : injecte les classes de composants */
+
+/* @tailwind utilities : injecte les classes utilitaires (flex, p-4, bg-..., etc.) */
+
+.mh-absolute {
+  position: absolute;
+}
+
+.mh-relative {
+  position: relative;
+}
+
+.mh-sticky {
+  position: sticky;
+}
+
+.-mh-right-1 {
+  right: -0.25rem;
+}
+
+.-mh-top-1 {
+  top: -0.25rem;
+}
+
+.mh-top-0 {
+  top: 0px;
+}
+
+.mh-mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mh-mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mh-mt-4 {
+  margin-top: 1rem;
+}
+
+.mh-mt-6 {
+  margin-top: 1.5rem;
+}
+
+.mh-flex {
+  display: flex;
+}
+
+.mh-grid {
+  display: grid;
+}
+
+.mh-h-10 {
+  height: 2.5rem;
+}
+
+.mh-h-2 {
+  height: 0.5rem;
+}
+
+.mh-h-5 {
+  height: 1.25rem;
+}
+
+.mh-h-8 {
+  height: 2rem;
+}
+
+.mh-h-screen {
+  height: 100vh;
+}
+
+.mh-min-h-screen {
+  min-height: 100vh;
+}
+
+.mh-w-10 {
+  width: 2.5rem;
+}
+
+.mh-w-2 {
+  width: 0.5rem;
+}
+
+.mh-w-5 {
+  width: 1.25rem;
+}
+
+.mh-w-64 {
+  width: 16rem;
+}
+
+.mh-w-8 {
+  width: 2rem;
+}
+
+.mh-w-full {
+  width: 100%;
+}
+
+.mh-flex-1 {
+  flex: 1 1 0%;
+}
+
+.mh-grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mh-flex-col {
+  flex-direction: column;
+}
+
+.mh-items-center {
+  align-items: center;
+}
+
+.mh-justify-end {
+  justify-content: flex-end;
+}
+
+.mh-justify-center {
+  justify-content: center;
+}
+
+.mh-gap-3 {
+  gap: 0.75rem;
+}
+
+.mh-gap-4 {
+  gap: 1rem;
+}
+
+.mh-space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}
+
+.mh-rounded-card {
+  border-radius: 8px;
+}
+
+.mh-rounded-full {
+  border-radius: 9999px;
+}
+
+.mh-rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.mh-border-b {
+  border-bottom-width: 1px;
+}
+
+.mh-border-r {
+  border-right-width: 1px;
+}
+
+.mh-border-t {
+  border-top-width: 1px;
+}
+
+.mh-border-gray-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(243 244 246 / var(--tw-border-opacity, 1));
+}
+
+.mh-border-gray-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(229 231 235 / var(--tw-border-opacity, 1));
+}
+
+.mh-bg-danger {
+  --tw-bg-opacity: 1;
+  background-color: rgb(164 38 44 / var(--tw-bg-opacity, 1));
+}
+
+.mh-bg-gray-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1));
+}
+
+.mh-bg-primary {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 120 212 / var(--tw-bg-opacity, 1));
+}
+
+.mh-bg-primary-light {
+  --tw-bg-opacity: 1;
+  background-color: rgb(222 236 249 / var(--tw-bg-opacity, 1));
+}
+
+.mh-bg-success {
+  --tw-bg-opacity: 1;
+  background-color: rgb(16 124 16 / var(--tw-bg-opacity, 1));
+}
+
+.mh-bg-warning {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 185 0 / var(--tw-bg-opacity, 1));
+}
+
+.mh-bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.mh-p-4 {
+  padding: 1rem;
+}
+
+.mh-p-6 {
+  padding: 1.5rem;
+}
+
+.mh-p-8 {
+  padding: 2rem;
+}
+
+.mh-px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.mh-px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.mh-px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.mh-px-8 {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.mh-py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.mh-py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}
+
+.mh-py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.mh-py-5 {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+
+.mh-text-center {
+  text-align: center;
+}
+
+.mh-text-right {
+  text-align: right;
+}
+
+.mh-text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+.mh-text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+.mh-text-6xl {
+  font-size: 3.75rem;
+  line-height: 1;
+}
+
+.mh-text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.mh-text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.mh-text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.mh-font-bold {
+  font-weight: 700;
+}
+
+.mh-font-medium {
+  font-weight: 500;
+}
+
+.mh-font-semibold {
+  font-weight: 600;
+}
+
+.mh-uppercase {
+  text-transform: uppercase;
+}
+
+.mh-tracking-wider {
+  letter-spacing: 0.05em;
+}
+
+.mh-text-danger {
+  --tw-text-opacity: 1;
+  color: rgb(164 38 44 / var(--tw-text-opacity, 1));
+}
+
+.mh-text-gray-500 {
+  --tw-text-opacity: 1;
+  color: rgb(107 114 128 / var(--tw-text-opacity, 1));
+}
+
+.mh-text-gray-600 {
+  --tw-text-opacity: 1;
+  color: rgb(75 85 99 / var(--tw-text-opacity, 1));
+}
+
+.mh-text-gray-700 {
+  --tw-text-opacity: 1;
+  color: rgb(55 65 81 / var(--tw-text-opacity, 1));
+}
+
+.mh-text-gray-800 {
+  --tw-text-opacity: 1;
+  color: rgb(31 41 55 / var(--tw-text-opacity, 1));
+}
+
+.mh-text-gray-900 {
+  --tw-text-opacity: 1;
+  color: rgb(17 24 39 / var(--tw-text-opacity, 1));
+}
+
+.mh-text-primary {
+  --tw-text-opacity: 1;
+  color: rgb(0 120 212 / var(--tw-text-opacity, 1));
+}
+
+.mh-text-success {
+  --tw-text-opacity: 1;
+  color: rgb(16 124 16 / var(--tw-text-opacity, 1));
+}
+
+.mh-text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.mh-shadow-card {
+  --tw-shadow: 0 1.6px 3.6px 0 rgba(0,0,0,0.13), 0 0.3px 0.9px 0 rgba(0,0,0,0.11);
+  --tw-shadow-colored: 0 1.6px 3.6px 0 var(--tw-shadow-color), 0 0.3px 0.9px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.mh-transition-colors {
+  transition-property: color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* ============================================ */
+
+/* STYLES GLOBAUX MEDHELP                       */
+
+/* (appliques au container racine .medhelp-root) */
+
+/* ============================================ */
+
+.medhelp-root {
+  /* Police Microsoft Segoe UI avec fallback pour Mac/Linux */
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Roboto", sans-serif;
+  /* Couleur de texte par defaut (gris fonce Microsoft) */
+  color: #323130;
+  /* Fond gris tres clair Microsoft */
+  background-color: #FAF9F8;
+}
+
+.hover\:mh-bg-gray-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:mh-text-gray-700:hover {
+  --tw-text-opacity: 1;
+  color: rgb(55 65 81 / var(--tw-text-opacity, 1));
+}

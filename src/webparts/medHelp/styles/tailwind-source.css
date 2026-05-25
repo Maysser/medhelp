@@ -1,0 +1,30 @@
+﻿/* ===================================================== */
+/* TAILWIND SOURCE - Source CSS pour la compilation     */
+/* ===================================================== */
+/* Ce fichier est lu par la CLI Tailwind pour generer    */
+/* le fichier final tailwind.module.scss                 */
+/*                                                       */
+/* IMPORTANT : on n'utilise PAS @tailwind base;          */
+/* car preflight: false est deja dans tailwind.config.js */
+/* ===================================================== */
+
+/* @tailwind components : injecte les classes de composants */
+@tailwind components;
+
+/* @tailwind utilities : injecte les classes utilitaires (flex, p-4, bg-..., etc.) */
+@tailwind utilities;
+
+/* ============================================ */
+/* STYLES GLOBAUX MEDHELP                       */
+/* (appliques au container racine .medhelp-root) */
+/* ============================================ */
+.medhelp-root {
+  /* Police Microsoft Segoe UI avec fallback pour Mac/Linux */
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Roboto", sans-serif;
+
+  /* Couleur de texte par defaut (gris fonce Microsoft) */
+  color: #323130;
+
+  /* Fond gris tres clair Microsoft */
+  background-color: #FAF9F8;
+}
